@@ -1,5 +1,3 @@
-# Importing a Level Asset into the Editor
-
 Since this level editor works off of Unity…pretty much any 3d Model can be imported and turned into a Level for Fast and Low.
 
 1)	Start a New Scene in Unity
