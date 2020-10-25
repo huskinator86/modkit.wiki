@@ -8,22 +8,24 @@ This repository is still a work in progress and should evolve over time dependin
 
 # Getting Started:
 Getting the tool up and running only takes several steps:
-1)Download Unity 2017.4.33.f1. This can be found on Unity’s main download page: https://unity3d.com/get-unity/download/archive
+
+1) Download Unity 2017.4.33.f1. This can be found on Unity’s main download page: https://unity3d.com/get-unity/download/archive
 Asset packages can only be built for this version of Unity for this tool
-2)Once installed, start a brand new project.
+
+2) Once installed, start a brand new project.
 
 ![](https://user-images.githubusercontent.com/70772967/97100425-dc664880-1669-11eb-94fc-9a70567cfd42.png)
 
 Please start a new project for each new level 
 
-3)Grab all the files from the Github repository.
-4)Find your saved project folder in Windows Explorer. The location of this folder is determined when you first create your project.  
+3) Grab all the files from the Github repository.
+4) Find your saved project folder in Windows Explorer. The location of this folder is determined when you first create your project.  
 
 ![](https://user-images.githubusercontent.com/70772967/97100430-f2740900-1669-11eb-9223-8a0d2db04258.png)
 
-5)Copy and paste all the files/folders (pulled from the Github repository) into here. Replace everything. It should look like the below image.
+5) Copy and paste all the files/folders (pulled from the Github repository) into here. Replace everything. It should look like the below image.
 
 ![](https://user-images.githubusercontent.com/70772967/97100431-f4d66300-1669-11eb-80f4-187c47cd13e3.png)
   
-6)Once the Unity Project recompiles all the new assets/scripts, you should be ready to start!
+6) Once the Unity Project recompiles all the new assets/scripts, you should be ready to start!
 
