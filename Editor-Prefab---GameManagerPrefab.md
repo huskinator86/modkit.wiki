@@ -1,5 +1,3 @@
-# Editor Prefab - GameManagerPrefab
-
 Located in the _ToolsforMods\Prefabs_ folder, the **GameManagerPrefab** is used to setup the possible player spawn points, customize the missions idle/hostile music, and adjust the enemy/civilian density. Note that, a scene **REQUIRES** this prefab…otherwise your player won’t spawn in the game.
 
 1)	Start by dragging the prefab onto the desired starting location
