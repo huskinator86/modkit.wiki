@@ -6,6 +6,10 @@ This editor is Unity based and **requires Unity 2017.4.33f1**. Using the Unity e
 
 This repository is still a work in progress and should evolve over time depending of game updates and community involvement. Let's get started!!!
 
+Please join the Fast and Low Discord if you have more questions! Feel free to DM me: Huskinator if you get stuck. I'll try to help to the best of my ability.
+
+Discord Channel: https://discord.gg/jksVxJ3
+
 # Getting Started:
 Getting the tool up and running only takes several steps:
 
