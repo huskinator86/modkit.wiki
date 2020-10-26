@@ -26,7 +26,7 @@ Asset packages can **only** be built for this version of Unity for this tool
 
 ![](https://user-images.githubusercontent.com/70772967/97100430-f2740900-1669-11eb-9223-8a0d2db04258.png)
 
-5) Copy and paste all the files/folders (pulled from the Github repository) into here. Replace everything.
+5) Copy and paste all the files/folders (pulled from the Github repository) your saved project directory, **replacing everything**.
 
 ![](https://user-images.githubusercontent.com/70772967/97100431-f4d66300-1669-11eb-80f4-187c47cd13e3.png)
 > It should look like the above image.
