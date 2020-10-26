@@ -2,15 +2,15 @@ Welcome to the Fast and Low Modkit Wiki
 
 This SDK is used to create custom content for the Asymmetric VR game "Fast and Low". At the moment, this editor is only used to create/add user-made missions/levels.
 
-This editor is Unity based…and requires Unity 2017.4.33f1 (which can be easily found on the Unity website). Using the Unity editor, users can import their own 3d-Assets, and use the tools to set-up things like enemy placements, enemy patrol paths, cover points and etc. Each of these tools will be covered in the documentation.
+This editor is Unity based…and **requires Unity 2017.4.33f1** (which can be easily found on the Unity website). Using the Unity editor, users can import their own 3d-Assets, and use the tools to set-up things like enemy placements, enemy patrol paths, cover points and etc. Each of these tools will be covered in the documentation.
 
 This repository is still a work in progress and should evolve over time depending of game updates and community involvement. Let's get started!!!
 
 # Getting Started:
 Getting the tool up and running only takes several steps:
 
-1) Download Unity 2017.4.33.f1. This can be found on Unity’s main download page: https://unity3d.com/get-unity/download/archive
-Asset packages can only be built for this version of Unity for this tool
+1) Download **Unity 2017.4.33.f1**. This can be found on Unity’s main download page: https://unity3d.com/get-unity/download/archive
+Asset packages can **only** be built for this version of Unity for this tool
 
 2) Once installed, start a brand new project.
 
