@@ -32,6 +32,6 @@ Creating a new level for Fast and Low generally follows the following steps:
 
 10. Delete the “PrototypeScene” scene from your project to avoid conflicts
 
-11. Export the Mod into an Assetpackage.
+11. Export the Mod into an Assetpackage. [Exporting your Mod](https://github.com/huskinator86/modkit/wiki/Exporting-your-Mod)
 
 12. Put the Mod in your FastandLow/Mods directory (which will be created upon starting up your game for the first time).
