@@ -28,3 +28,6 @@ Asset packages can only be built for this version of Unity for this tool
 > It should look like the above image.
   
 6) Once the Unity Project recompiles all the new assets/scripts, you should be ready to start!
+
+
+[Next Page: General Overview](https://github.com/huskinator86/modkit/wiki/General-Overview)
