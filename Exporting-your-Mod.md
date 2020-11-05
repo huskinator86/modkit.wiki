@@ -10,3 +10,5 @@ Fill in the information and press **Export Mod**.
   
 Try to come up with a **unique** Mod-Name and Scene name to avoid conflicts with other mods!
 
+Note. Author Name must match your Steam Player name if you want to upload through Workshop
+
